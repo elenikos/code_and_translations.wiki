@@ -1,0 +1,1450 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: YOURLS 1.7\n"
+"POT-Creation-Date: 2014-01-11 11:50+0100\n"
+"PO-Revision-Date: 2015-05-25 12:28+0200\n"
+"Last-Translator: Nikos Koukos <koukos_n@yahoo.com>\n"
+"Language-Team: Nikos Koukos <koukos_n@yahoo.com>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 1.5.4\n"
+"X-Poedit-KeywordsList: yourls__;yourls_e;yourls_s;yourls_se;"
+"yourls_esc_attr__;yourls_esc_html__;yourls_x;yourls_ex;yourls_esc_attr_x;"
+"yourls_esc_html_x;yourls_n:1,2;yourls_nx:1,2;yourls_n_noop:1,2;"
+"yourls_nx_noop:1,2\n"
+"X-Poedit-Basepath: .\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Language: Greek-Ελληνικά\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: yourls-infos.php:204
+#, php-format
+msgid "Statistics for %s"
+msgstr "Στατιστικά για %s"
+
+#: yourls-infos.php:211 admin/index.php:15 admin/index.php:34
+#: admin/index.php:93 includes/functions-html.php:209
+#: includes/functions-html.php:221 includes/functions-html.php:464
+#: includes/functions-html.php:626
+msgid "Short URL"
+msgstr "Μικρό URL"
+
+#: yourls-infos.php:227
+msgid "Aggregate stats for duplicate short URLs"
+msgstr "Συγκεντρωτικά στατιστικά στοιχεία για διπλά μικρά URL"
+
+#: yourls-infos.php:229 includes/functions-html.php:464
+msgid "Long URL"
+msgstr "Μεγάλο URL"
+
+#: yourls-infos.php:235 yourls-infos.php:246
+msgid "Traffic statistics"
+msgstr "Στατιστικά επισκεψιμότητας"
+
+#: yourls-infos.php:236 yourls-infos.php:432
+msgid "Traffic location"
+msgstr "Τοποθεσία επισκεψιμότητας"
+
+#: yourls-infos.php:237 yourls-infos.php:469
+msgid "Traffic sources"
+msgstr "Πηγή επισκεψιμότητας"
+
+#: yourls-infos.php:239 yourls-infos.php:539 includes/functions-html.php:505
+#: includes/functions-html.php:506
+msgid "Share"
+msgstr "Μοιράσου"
+
+#: yourls-infos.php:254 yourls-infos.php:294
+msgid "Last 24 hours"
+msgstr "Τελευταίες 24 ώρες"
+
+#: yourls-infos.php:255 yourls-infos.php:296
+msgid "Last 7 days"
+msgstr "Τελευταίες 7 μέρες"
+
+#: yourls-infos.php:256 yourls-infos.php:298
+msgid "Last 30 days"
+msgstr "Τελευταίες 30 μέρες"
+
+#: yourls-infos.php:257 yourls-infos.php:300
+msgid "All time"
+msgstr "Όλα"
+
+#: yourls-infos.php:309
+#, php-format
+msgid "Number of hits : %s"
+msgstr "Αριθμός επισκέψεων: %s"
+
+#: yourls-infos.php:332
+msgid "Historical click count"
+msgstr "Ιστορική καταμέτρηση των κλικ"
+
+#: yourls-infos.php:338
+#, php-format
+msgid "about 1 day ago"
+msgid_plural "about %s days ago"
+msgstr[0] "Περίπου 1 ημέρα πριν"
+msgstr[1] "Περίπου %s ημέρες πριν"
+
+#. //translators: eg Short URL created on March 23rd 1972
+#: yourls-infos.php:341
+#, php-format
+msgid "Short URL created on %s"
+msgstr "Το μικρό URL δημιουργήθηκε στις %s"
+
+#: yourls-infos.php:356 yourls-infos.php:363
+#, php-format
+msgid "%s per day"
+msgstr "%s την ημέρα"
+
+#: yourls-infos.php:359
+#, php-format
+msgid "%s per hour"
+msgstr "%s την ώρα"
+
+#: yourls-infos.php:366
+#, php-format
+msgid "%s hit"
+msgid_plural "%s hits"
+msgstr[0] "%s σε κάθε επίσκεψη"
+msgstr[1] "%s στις επισκέψεις"
+
+#: yourls-infos.php:373
+msgid "Best day"
+msgstr "Καλύτερη μέρα"
+
+#. //translators: eg. 43 hits on January 1, 1970
+#: yourls-infos.php:380
+#, php-format
+msgid "<strong>%1$s</strong> hit on %2$s"
+msgid_plural "<strong>%1$s</strong> hits on %2$s"
+msgstr[0] "<strong>%1$s</strong> επίσκεψη την %2$s"
+msgstr[1] "<strong>%1$s</strong> επισκέψεις την %2$s"
+
+#: yourls-infos.php:381 yourls-infos.php:443
+msgid "Click for more details"
+msgstr "Κλικ για περισσότερες πληροφορίες"
+
+#: yourls-infos.php:387 yourls-infos.php:390
+#, php-format
+msgid "Year %s"
+msgstr "Έτος %s"
+
+#: yourls-infos.php:409 yourls-infos.php:447
+#, php-format
+msgid "1 hit"
+msgid_plural "%s hits"
+msgstr[0] "1 επίσκεψη"
+msgstr[1] "%s επισκέψεις"
+
+#: yourls-infos.php:426
+msgid "No traffic yet. Get some clicks first!"
+msgstr "Δεν υπάρχει ακόμα επισκεψιμότητα. Αποκτήστε πρώτα κάποια κλικ!"
+
+#: yourls-infos.php:441
+msgid "Top 5 countries"
+msgstr "Οι καλύτερες 5 χώρες"
+
+#: yourls-infos.php:454
+msgid "Overall traffic"
+msgstr "Συνολική επισκεψιμότητα"
+
+#: yourls-infos.php:463
+msgid "No country data."
+msgstr "Δεν υπάρχουν στοιχεία χώρας."
+
+#: yourls-infos.php:478
+msgid "Referrer shares"
+msgstr "Διαμοιράσεις παραπέμποντα"
+
+#: yourls-infos.php:481
+msgid "Others"
+msgstr "Άλλοι"
+
+#: yourls-infos.php:485 yourls-infos.php:518
+msgid "Referrers"
+msgstr "Παραπέμποντες"
+
+#: yourls-infos.php:492 yourls-infos.php:502
+msgid "(details)"
+msgstr "(λεπτομέρειες)"
+
+#: yourls-infos.php:502
+msgid "Various:"
+msgstr "Διάφορα:"
+
+#: yourls-infos.php:516
+msgid "Direct vs Referrer Traffic"
+msgstr "\"Απευθείας\" συγκριτικά με \"Επισκεψιμότητα παραπέμποντα\""
+
+#: yourls-infos.php:518
+msgid "Direct"
+msgstr "Απευθείας"
+
+#: yourls-infos.php:520
+msgid "Direct traffic:"
+msgstr "Απευθείας επισκεψιμότητα"
+
+#: yourls-infos.php:520 yourls-infos.php:521
+#, php-format
+msgid "<strong>%s</strong> hit"
+msgid_plural "<strong>%s</strong> hits"
+msgstr[0] "<strong>%s</strong> επίσκεψη"
+msgstr[1] "<strong>%s</strong> επισκέψεις"
+
+#: yourls-infos.php:521
+msgid "Referrer traffic:"
+msgstr "Επισκεψιμότητα παραπέμποντα:"
+
+#: yourls-infos.php:530
+msgid "No referrer data."
+msgstr "Δεν υπάρχουν στοιχεία παραπέμποντα"
+
+#: yourls-infos.php:541
+msgid "Short link"
+msgstr "Μικρό URL"
+
+#: yourls-infos.php:541 includes/functions-html.php:359
+msgid "Quick Share"
+msgstr "Γρήγορος διαμοιρασμός"
+
+#: admin/index.php:13 admin/index.php:38 admin/index.php:97
+#: includes/functions-html.php:210 includes/functions-html.php:222
+msgid "URL"
+msgstr "URL"
+
+#: admin/index.php:42 includes/functions-html.php:211
+#: includes/functions-html.php:464
+msgid "Title"
+msgstr "Τίτλος"
+
+#: admin/index.php:46 admin/index.php:105
+msgid "IP Address"
+msgstr "Διεύθυνση IP"
+
+#: admin/index.php:50
+#, php-format
+msgid "Searching for <strong>%1$s</strong> in <strong>%2$s</strong>."
+msgstr "Ψάχνοντας για <strong>%1$s</strong> σε <strong>%2$s</strong>."
+
+#: admin/index.php:101 includes/functions-html.php:223
+#: includes/functions-html.php:628
+msgid "Date"
+msgstr "Ημερομηνία"
+
+#: admin/index.php:109 includes/functions-html.php:225
+#: includes/functions-html.php:630
+msgid "Clicks"
+msgstr "Κλικς"
+
+#: admin/index.php:187 admin/index.php:198 admin/index.php:209
+#, php-format
+msgid "Short URL created, but could not redirect to %s !"
+msgstr "Δημιουργήθηκε μικρό URL, αλλά δεν μπορεί να ανακατευθύνει σε %s !"
+
+#: admin/index.php:219
+msgid "Unknown \"Share\" bookmarklet"
+msgstr "Άγνωστος  \"Share\"  σελιδοδείκτης"
+
+#: admin/index.php:272
+#, php-format
+msgid ""
+"Display <strong>%1$s</strong> to <strong class=\"increment\">%2$s</strong> "
+"of <strong class=\"increment\">%3$s</strong> URLs"
+msgstr ""
+"Εμφάνισε <strong>%1$s</strong> σε <strong class=\"increment\">%2$s</strong> "
+"των <strong class=\"increment\">%3$s</strong> URLs"
+
+#: admin/index.php:274
+#, php-format
+msgid "counting <strong>1</strong> click"
+msgid_plural "counting <strong>%s</strong> clicks"
+msgstr[0] "καταμέτρηση <strong>1</strong> κλικ"
+msgstr[1] "καταμέτρηση <strong>%s</strong> κλικς"
+
+#: admin/index.php:277
+#, php-format
+msgid ""
+"Overall, tracking <strong class=\"increment\">%1$s</strong> links, <strong>"
+"%2$s</strong> clicks, and counting!"
+msgstr ""
+"Συνολικά,  <strong class=\"increment\">%1$s</strong> ανιχνευθέντες "
+"σύνδεσμοι, <strong>%2$s</strong> κλικς, και συνεχίζουμε !"
+
+#: admin/index.php:337
+msgid "No URL"
+msgstr "Δεν υπάρχει URL"
+
+#: admin/install.php:13 admin/install.php:18
+#, php-format
+msgid "%s version is too old. Ask your server admin for an upgrade."
+msgstr ""
+"Η %s έκδοση είναι πολύ παλιά. Ζητήστε από τον διαχειριστή του συστήματός σας "
+"μια αναβάθμιση."
+
+#: admin/install.php:24
+msgid "YOURLS already installed."
+msgstr "Το YOURLS είναι ήδη εγκατεστημένο."
+
+#: admin/install.php:35
+msgid "File <tt>.htaccess</tt> successfully created/updated."
+msgstr "Το αρχείο <tt>.htaccess</tt> ενημερώθηκε επιτυχώς!"
+
+#: admin/install.php:37
+msgid ""
+"Could not write file <tt>.htaccess</tt> in YOURLS root directory. You will "
+"have to do it manually. See <a href=\"http://yourls.org/htaccess\">how</a>."
+msgstr ""
+"Το αρχείο <tt>.htaccess</tt> στο ριζικό φάκελο του YOURLS δεν μπόρεσε να "
+"γραφτεί. Θα πρέπει να το κάνετε με το χέρι. Δείτε <a href=\"http://yourls."
+"org/htaccess\">πώς</a>."
+
+#: admin/install.php:50 admin/install.php:71
+msgid "Install YOURLS"
+msgstr "Εγκατέστησε το YOURLS"
+
+#: admin/install.php:74
+msgid "YOURLS Administration Page"
+msgstr "Σελίδα διαχείρισης του YOURLS"
+
+#: admin/plugins.php:38
+msgid "Unsupported action"
+msgstr "Η ενέργεια δεν υποστηρίζεται"
+
+#: admin/plugins.php:42
+msgid "No plugin specified, or not a valid plugin"
+msgstr "Δεν επιλέχτηκε πρόσθετο, ή το πρόσθετο δεν είναι έγκυρο"
+
+#: admin/plugins.php:51
+msgid "Plugin has been activated"
+msgstr "Το πρόσθετο ενεργοποιήθηκε"
+
+#: admin/plugins.php:53
+msgid "Plugin has been deactivated"
+msgstr "Το πρόσθετο απενεργοποιήθηκε"
+
+#: admin/plugins.php:58 includes/functions-html.php:745
+msgid "Manage Plugins"
+msgstr "Διαχείριση προσθέτων"
+
+#: admin/plugins.php:63
+msgid "Plugins"
+msgstr "Πρόσθετα"
+
+#: admin/plugins.php:70
+#, php-format
+msgid "%s plugin"
+msgid_plural "%s plugins"
+msgstr[0] "%s πρόσθετο"
+msgstr[1] "%s πρόσθετα"
+
+#. //translators: "you have '3 plugins' installed and '1' activated"
+#: admin/plugins.php:74
+#, php-format
+msgid ""
+"You currently have <strong>%1$s</strong> installed, and <strong>%2$s</"
+"strong> activated"
+msgstr ""
+"Έχετε ήδη το  <strong>%1$s</strong> εγκατεστημένο, και <strong>%2$s</strong> "
+"ενεργοποιημένο"
+
+#: admin/plugins.php:79
+msgid "Plugin Name"
+msgstr "Όνομα Πρόσθετου"
+
+#: admin/plugins.php:80
+msgid "Version"
+msgstr "Έκδοση"
+
+#: admin/plugins.php:81
+msgid "Description"
+msgstr "Περιγραφή"
+
+#: admin/plugins.php:82
+msgid "Author"
+msgstr "Συγγραφέας"
+
+#: admin/plugins.php:83
+msgid "Action"
+msgstr "Ενέργεια"
+
+#: admin/plugins.php:118
+msgid "Deactivate"
+msgstr "Απενεργοποίηση"
+
+#: admin/plugins.php:122
+msgid "Activate"
+msgstr "Ενεργοποίηση"
+
+#: admin/plugins.php:133
+#, php-format
+msgid "plugin file location: %s"
+msgstr "τοποθεσία αρχείου του προσθέτου: %s"
+
+#: admin/plugins.php:150
+msgid "Toggle active/inactive plugins"
+msgstr "Εναλλάξτε ενεργοποιημένα/απενεργοποιημένα πρόσθετα"
+
+#: admin/plugins.php:157
+msgid ""
+"If something goes wrong after you activate a plugin and you cannot use "
+"YOURLS or access this page, simply rename or delete its directory, or rename "
+"the plugin file to something different than <code>plugin.php</code>."
+msgstr ""
+"Αν κάτι πάει στραβά αφού έχετε ενεργοποιήσει ένα πρόσθετο και δεν μπορείτε "
+"να χρησιμοποιήσετε το YOURLS ή να έχετε πρόσβαση σ' αυτή τη σελίδα, απλώς "
+"μετονομάστε ή διαγράψτε τον φάκελό του, ή μετονομάστε το αρχείο του "
+"προσθέτου σε κάτι διαφορετικό από <code>plugin.php</code>."
+
+#: admin/plugins.php:159
+msgid "More plugins"
+msgstr "Περισσότερα πρόσθετα"
+
+#: admin/plugins.php:161
+msgid ""
+"For more plugins, head to the official <a href=\"http://yourls.org/pluginlist"
+"\">Plugin list</a>."
+msgstr ""
+"Για περισσότερα πρόσθετα, πλοηγηθείτε στην επίσημη <a href=\"http://yourls."
+"org/pluginlist\">Λίστα Προσθέτων</a>."
+
+#: admin/tools.php:6
+msgid "Cool YOURLS Tools"
+msgstr "Ωραία εργαλεία YOURLS"
+
+#: admin/tools.php:13
+msgid "Bookmarklets"
+msgstr "Σελιδοδείκτες"
+
+#: admin/tools.php:15
+msgid ""
+"YOURLS comes with handy <span>bookmarklets</span> for easier link shortening "
+"and sharing."
+msgstr ""
+"Το YOURLS συνοδεύεται από χρήσιμους <span>σελιδοδείκτες</span> για να "
+"μικραίνετε πιο εύκολα τους συνδέσμους και για διαμοιρασμό."
+
+#: admin/tools.php:17
+msgid "Standard or Instant, Simple or Custom"
+msgstr "Κανονικό ή Στιγμιαίο, Απλό ή Φτιαχτό"
+
+#: admin/tools.php:20
+msgid ""
+"The <span>Standard Bookmarklets</span> will take you to a page where you can "
+"easily edit or delete your brand new short URL."
+msgstr ""
+"Ο <span>Κανονικός Σελιδοδείκτηςs</span> θα σας οδηγήσει σε μια σελίδα όπου "
+"μπορείτε εύκολα να τροποποιήσετε ή να διαγράψετε το ολοκαίνουριο μικρό URL "
+"σας."
+
+#: admin/tools.php:22
+msgid ""
+"The <span>Instant Bookmarklets</span> will pop the short URL without leaving "
+"the page you are viewing."
+msgstr ""
+"Ο <span>Στιγμιαίος Σελιδοδείκτης</span> θα παρουσιάσει το μικρό URL χωρίς να "
+"αφήσετε τη σελίδα την οποία βλέπετε."
+
+#: admin/tools.php:24
+msgid ""
+"The <span>Simple Bookmarklets</span> will generate a short URL with a random "
+"or sequential keyword."
+msgstr ""
+"Ο <span>Απλός Σελιδοδείκτης</span> θα παράγει ένα μικρό URL με μια τυχαία ή "
+"ακόλουθη λέξη κλειδί."
+
+#: admin/tools.php:26
+msgid ""
+"The <span>Custom Keyword Bookmarklets</span> will prompt you for a custom "
+"keyword first."
+msgstr ""
+"Οι <span>Φτιαχτοί Σελιδοδείκτες λέξεων κλειδιών</span> θα σας ζητήσουν πρώτα "
+"μια λέξη κλειδί."
+
+#: admin/tools.php:30
+msgid ""
+"If you want to share a description along with the link you're shortening, "
+"simply <span>select text</span> on the page you're viewing before clicking "
+"on your bookmarklet link"
+msgstr ""
+"Αν θέλετε να διαμοιραστείτε μια περιγραφή μαζί με τον σύνδεσμο που "
+"μικραίνετε, απλώς <span>επιλέξτε κείμενο</span> στη σελίδα που βλέπετε πριν "
+"να κάνετε κλικ στον σύνδεσμο του σελιδοδείκτη"
+
+#: admin/tools.php:33
+msgid "The Bookmarklets"
+msgstr "Οι Σελιδοδείκτες"
+
+#: admin/tools.php:35 admin/tools.php:62
+msgid "Click and drag links to your toolbar (or right-click and bookmark it)"
+msgstr ""
+"Κάντε κλικ και σύρετε συνδέσμους στη μπάρα εργαλείων σας (ή κάντε δεξί κλικ "
+"και βάλτε το στα αγαπημένα)"
+
+#: admin/tools.php:41
+msgid "Standard (new page)"
+msgstr "Κανονικός (νέα σελίδα)"
+
+#: admin/tools.php:42
+msgid "Instant (popup)"
+msgstr "Στιγμιαίος (popup)"
+
+#: admin/tools.php:47
+msgid "Simple"
+msgstr "Απλός"
+
+#: admin/tools.php:48 admin/tools.php:49 admin/tools.php:53 admin/tools.php:54
+#: admin/tools.php:68 admin/tools.php:70 admin/tools.php:72
+msgid "Drag to your toolbar!"
+msgstr "Σύρτε στην μπάρα εργαλείων σας!"
+
+#: admin/tools.php:48
+msgid "Shorten"
+msgstr "Μικρύνετε"
+
+#: admin/tools.php:49
+msgid "Instant Shorten"
+msgstr "Στιγμιαίο κόντεμα"
+
+#: admin/tools.php:52
+msgid "Custom Keyword"
+msgstr "Δική σας λέξη κλειδί"
+
+#: admin/tools.php:53
+msgid "Custom shorten"
+msgstr "Μικρύνετε με τον τρόπο σας"
+
+#: admin/tools.php:54
+msgid "Instant Custom Shorten"
+msgstr "Στιγμιαίο κόντεμα με τον δικό σας τρόπο"
+
+#: admin/tools.php:59
+msgid "Social Bookmarklets"
+msgstr "Κοινωνικοί σελιδοδείκτες"
+
+#: admin/tools.php:61
+msgid "Create a short URL and share it on social networks, all in one click!"
+msgstr ""
+"Δημιουργήστε ένα μικρό URL και μοιραστείτε το στα κοινωνικά δίκτυα, όλα με "
+"ένα κλικ!"
+
+#: admin/tools.php:64
+msgid "Shorten and share:"
+msgstr "Μικρύνετε και μοιραστείτε:"
+
+#: admin/tools.php:68
+msgid "YOURLS &amp; Facebook"
+msgstr "YOURLS &amp; Facebook"
+
+#: admin/tools.php:70
+msgid "YOURLS &amp; Twitter"
+msgstr "YOURLS &amp; Twitter"
+
+#: admin/tools.php:72
+msgid "YOURLS &amp; Tumblr"
+msgstr "YOURLS &amp; Tumblr"
+
+#: admin/tools.php:80
+msgid "Prefix-n-Shorten"
+msgstr "Πρόθεμα και κόντεμα URL"
+
+#: admin/tools.php:82
+#, php-format
+msgid ""
+"When viewing a page, you can also prefix its full URL: just head to your "
+"browser's address bar, add \"<span>%s</span>\" to the beginning of the "
+"current URL (right before its 'http://' part) and hit enter."
+msgstr ""
+"Όταν βλέπετε μια σελίδα, μπορείτε επίσης να βάλετε πρόθεμα σε ολόκληρο το "
+"URL: απλά πηγαίνετε στο πεδίο διεύθυνσης του περιηγητή σας, προσθέστε "
+"\"<span>%s</span>\" στην αρχή του URL (ακριβώς πριν από το  'http://') και "
+"πατήστε το Enter."
+
+#: admin/tools.php:85
+msgid ""
+"Note: this will probably not work if your web server is running on Windows"
+msgstr ""
+"Σημείωση: αυτό μάλλον δεν θα δουλέψει αν ο εξυπηρετητής του ιστού σας "
+"\"τρέχει\" σε Windows"
+
+#: admin/tools.php:87
+msgid " (which seems to be the case here)"
+msgstr "(το οποίο φαίνεται να είναι η περίπτωση εδώ)"
+
+#: admin/tools.php:93
+msgid "Secure passwordless API call"
+msgstr "Ασφαλής κλή του API χωρίς κωδικό"
+
+#: admin/tools.php:96
+msgid ""
+"YOURLS allows API calls the old fashioned way, using <tt>username</tt> and "
+"<tt>password</tt> parameters."
+msgstr ""
+"Το YOURLS επιτρέπει κλήσεις σε API με τον παλιό τρόπο, χρησιμοποιώντας σαν "
+"παραμέτρους  <tt>όνομα χρήστη</tt> και <tt>κωδικό</tt>."
+
+#: admin/tools.php:98
+msgid ""
+"If you're worried about sending your credentials into the wild, you can also "
+"make API calls without using your login or your password, using a secret "
+"signature token."
+msgstr ""
+"Αν ανησυχείτε σχετικά με την αποστολή των στοιχείων σας στο άγνωστο, "
+"μπορείτε επίσης να κάνετε κλήσεις στο API χωρίς να χρησιμοποιήσετε την "
+"σύνδεση ή τον κωδικό σας, χρησιμοποιώντας μια κρυφή υπογραφή"
+
+#: admin/tools.php:102
+#, php-format
+msgid "Your secret signature token: <strong><code>%s</code></strong>"
+msgstr "Η κρυφή σας υπογραφή: <strong><code>%s</code></strong>"
+
+#: admin/tools.php:103
+msgid "(It's a secret. Keep it secret) "
+msgstr "(Είναι μυστική. Κρατήστε τη μυστική)"
+
+#: admin/tools.php:106
+msgid ""
+"This signature token can only be used with the API, not with the admin "
+"interface."
+msgstr ""
+"Αυτή η μυστική υπογραφή μπορεί μόνο να χρησιμοποιηθεί με το API, όχι με την "
+"διεπαφή του διαχειριστή."
+
+#: admin/tools.php:109
+msgid "Usage of the signature token"
+msgstr "Χρήση της μυστικής υπογραφής"
+
+#: admin/tools.php:110
+msgid "Simply use parameter <tt>signature</tt> in your API requests. Example:"
+msgstr ""
+"Απλά χρησιμοποιήστε την παράμετρο <tt>signature</tt> στις κλήσεις του API "
+"σας. Παράδειγμα:"
+
+#: admin/tools.php:114
+msgid "Usage of a time limited signature token"
+msgstr "Χρήσης μιας περιορισμένης χρονικά μυστικής υπογραφής"
+
+#: admin/tools.php:117 admin/tools.php:119
+msgid "actual value:"
+msgstr "ενεργή τιμή"
+
+#: admin/tools.php:122
+msgid ""
+"Now use parameters <tt>signature</tt> and <tt>timestamp</tt> in your API "
+"requests. Example:"
+msgstr ""
+"Τώρα χρησιμοποιήστε τις παραμέτρους <tt>signature</tt> και <tt>timestamp</"
+"tt> στις κλήσεις του API σας. Παράδειγμα:"
+
+#: admin/tools.php:124
+msgid "Actual values:"
+msgstr "Ενεργές τιμές;"
+
+#: admin/tools.php:126
+#, php-format
+msgid "This URL would be valid for only %s seconds"
+msgstr "Αυτό το URL θα είναι ενεργό μόνο για  %s δευτερόλεπτα"
+
+#: admin/tools.php:130
+#, php-format
+msgid "See the <a href=\"%s\">API documentation</a> for more"
+msgstr "Δείτε το <a href=\"%s\">τεκμηρίωση του API</a> για περισσότερα"
+
+#: admin/upgrade.php:9 admin/upgrade.php:13
+msgid "Upgrade YOURLS"
+msgstr "Αναβαθμίστε το YOURLS"
+
+#: admin/upgrade.php:18
+#, php-format
+msgid "Upgrade not required. Go <a href=\"%s\">back to play</a>!"
+msgstr ""
+"Δεν χρειάζεται αναβάθμιση. Πηγαίνετε <a href=\"%s\">πίσω για να συνεχίσετε</"
+"a>!"
+
+#: admin/upgrade.php:51
+msgid "Your current installation needs to be upgraded."
+msgstr "Η τωρινή σας έκδοση χρειάζεται αναβάθμιση"
+
+#: admin/upgrade.php:52
+msgid ""
+"Please, pretty please, it is recommended that you <strong>backup</strong> "
+"your database<br/>(you should do this regularly anyway)"
+msgstr ""
+"Σας παρακαλούμε πολύ να <strong>πάρετε αντίγραφο ασφαλείας</strong>της βάσης "
+"δεδομένων σας<br/>(έτσι κι αλλιώς πρέπει να το κάνετε συχνά)"
+
+#: admin/upgrade.php:53
+msgid ""
+"Nothing awful <em>should</em> happen, but this doesn't mean it <em>won't</"
+"em> happen, right? ;)"
+msgstr ""
+"Δεν <em>είναι</em> απαραίτητο να έχει συμβεί κάτι κακό, αλλά αυτό δεν "
+"σημαίνει ότι <em>δεν θα</em> συμβεί, έτσι δεν είναι; ;)"
+
+#: admin/upgrade.php:54
+msgid ""
+"On every step, if <span class='error'>something goes wrong</span>, you'll "
+"see a message and hopefully a way to fix."
+msgstr ""
+"Σε κάθε βήμα, αν <span class='error'>κάτι πάει στραβά</span>, θα δείτε ένα "
+"μήνυμα λάθους και ελπίζουμε έναν τρόπο να το διορθώσετε"
+
+#: admin/upgrade.php:55
+msgid ""
+"If everything goes too fast and you cannot read, <span class=\"success"
+"\">good for you</span>, let it go :)"
+msgstr ""
+"Αν όλα γίνονται πολύ γρήγορα και δεν προλαβαίνετε να διαβάσετε,  <span class="
+"\"success\">καλύτερα για σας</span>, μην κάνετε τίποτα :)"
+
+#: admin/upgrade.php:56
+msgid "Once you are ready, press \"Upgrade\" !"
+msgstr "Μόλις είστε έτοιμοι, πατήστε \"Upgrade\" !"
+
+#: admin/upgrade.php:65
+msgid "Upgrade"
+msgstr "Αναβάθμιση"
+
+#: admin/upgrade.php:77
+msgid "Your installation is now up to date ! "
+msgstr "Η εγκατάστασή σας είναι τώρα ενημερωμένη"
+
+#: admin/upgrade.php:78
+#, php-format
+msgid "Go back to <a href=\"%s\">the admin interface</a>"
+msgstr "Πηγαίνετε πίσω στον <a href=\"%s\">πίνακα διαχείρισης</a>"
+
+#: includes/auth.php:53
+#, php-format
+msgid "Could not auto-encrypt passwords. Error was: \"%s\"."
+msgstr ""
+"Οι κωδικοί δεν μπόρεσαν να αυτοκρυπτογραφηθούν. Το σφάλμα ήταν: \"%s\"."
+
+#: includes/auth.php:55
+#, php-format
+msgid "<a href=\"%s\">Get help</a>."
+msgstr "<a href=\"%s\">Λήψη βοήθειας</a>."
+
+#: includes/auth.php:57
+#, php-format
+msgid "<a href=\"%s\">Click here</a> to dismiss this message for one week."
+msgstr ""
+"<a href=\"%s\">Κάντε κλικ εδώ</a> για να μην βλέπετε αυτό το μήνυμα για μια "
+"εβδομάδα"
+
+#: includes/class-mysql.php:39
+msgid ""
+"YOURLS requires the mysql, mysqli or pdo_mysql PHP extension. No extension "
+"found. Check your server config, or contact your host."
+msgstr ""
+"Το YOURLS χρειάζεται mysql, mysqli ή pdo_mysql επέκταση της PHP. Δεν βρέθηκε "
+"επέκταση. Ελέγξτε τις ρυθμίσεις του εξυπηρετητή σας, ή επικοινωνήστε με τον "
+"host σας."
+
+#: includes/class-mysql.php:40 includes/functions-install.php:16
+#: includes/functions.php:438 includes/functions.php:450
+msgid "Fatal error"
+msgstr "Κρίσιμο σφάλμα"
+
+#: includes/functions-auth.php:26
+msgid "Logged out successfully"
+msgstr "Αποσυνδεθήκατε επιτυχώς"
+
+#: includes/functions-auth.php:102
+msgid "Invalid username or password"
+msgstr "Άκυρο όνομα χρήστη ή κωδικός"
+
+#: includes/functions-auth.php:104
+msgid "Please log in"
+msgstr "Παρακαλούμε συνδεθείτε"
+
+#: includes/functions-html.php:142
+#, php-format
+msgid "1 query"
+msgid_plural "%s queries"
+msgstr[0] "1 ερώτημα"
+msgstr[1] "%s ερωτήματα"
+
+#: includes/functions-html.php:147
+#, php-format
+msgid "Powered by %s"
+msgstr "Ισχυροποιείται από %s"
+
+#: includes/functions-html.php:175
+msgid "Enter the URL"
+msgstr "Εισάγετε το URL"
+
+#: includes/functions-html.php:176
+msgid "Optional "
+msgstr "Προαιρετικό"
+
+#: includes/functions-html.php:176
+msgid "Custom short URL"
+msgstr "Ιδιαίτερο μικρό URL"
+
+#: includes/functions-html.php:178
+msgid "Shorten The URL"
+msgstr "Μίκρυνε το URL"
+
+#: includes/functions-html.php:212 includes/functions-html.php:224
+#: includes/functions-html.php:629
+msgid "IP"
+msgstr "IP"
+
+#. //translators: "Search for <input field with text to search> in <select dropdown with URL, title...>"
+#: includes/functions-html.php:216
+#, php-format
+msgid "Search for %1$s in %2$s"
+msgstr "Ψάξε για %1$s στο %2$s"
+
+#: includes/functions-html.php:230
+msgid "Ascending"
+msgstr "Αυξανόμενα"
+
+#: includes/functions-html.php:231
+msgid "Descending"
+msgstr "Μειούμενα"
+
+#. //translators: "Order by <criteria dropdown (date, clicks...)> in <order dropdown (Descending or Ascending)>"
+#: includes/functions-html.php:235
+#, php-format
+msgid "Order by %1$s %2$s"
+msgstr "Κατάταξη σύμφωνα με %1$s %2$s"
+
+#. //translators: "Show <text field> rows"
+#: includes/functions-html.php:240
+#, php-format
+msgid "Show %s rows"
+msgstr "Δείξε %s γραμμές"
+
+#: includes/functions-html.php:245
+msgid "more"
+msgstr "περισσότερα"
+
+#: includes/functions-html.php:246
+msgid "less"
+msgstr "λιγότερα"
+
+#. //translators: "Show links with <more/less> than <text field> clicks"
+#: includes/functions-html.php:251
+#, php-format
+msgid "Show links with %1$s than %2$s clicks"
+msgstr "Δείξε συνδέσμους με %1$s από %2$s κλικ"
+
+#: includes/functions-html.php:256
+msgid "before"
+msgstr "πριν"
+
+#: includes/functions-html.php:257
+msgid "after"
+msgstr "μετά"
+
+#: includes/functions-html.php:258
+msgid "between"
+msgstr "ανάμεσα"
+
+#. //translators: "Show links created <before/after/between> <date input> <"and" if applicable> <date input if applicable>"
+#: includes/functions-html.php:265
+#, php-format
+msgid "Show links created %1$s %2$s %3$s %4$s"
+msgstr "Δείξε συνδέσμους που δημιουργήθηκαν %1$s %2$s %3$s %4$s"
+
+#: includes/functions-html.php:269
+msgid "Search"
+msgstr "Αναζήτηση"
+
+#: includes/functions-html.php:271
+msgid "Clear"
+msgstr "Εκκαθάριση"
+
+#: includes/functions-html.php:291
+#, php-format
+msgid "1 page"
+msgid_plural "%s pages"
+msgstr[0] "1 σελίδα"
+msgstr[1] "%s σελίδες"
+
+#: includes/functions-html.php:299 includes/functions-html.php:313
+msgid "Go to First Page"
+msgstr "Πήγαινε στην Αρχική Σελίδα"
+
+#: includes/functions-html.php:299
+msgid "&laquo; First"
+msgstr "&laquo; Πρώτη"
+
+#: includes/functions-html.php:313
+msgid "Last &raquo;"
+msgstr "Τελευταία &raquo;"
+
+#: includes/functions-html.php:357
+msgid "Your short link"
+msgstr "Ο μικρός σου σύνδεσμος"
+
+#: includes/functions-html.php:388
+msgid "Long link"
+msgstr "Μακρύς σύνδεσμος"
+
+#: includes/functions-html.php:390 includes/functions-html.php:499
+#: includes/functions-html.php:500
+msgid "Stats"
+msgstr "Στατιστικές"
+
+#: includes/functions-html.php:404
+msgid "Share with"
+msgstr "Μοιράσου με"
+
+#: includes/functions-html.php:405
+msgid "Tweet this!"
+msgstr "Κάνε tweet!"
+
+#: includes/functions-html.php:406
+msgid "Share on Facebook"
+msgstr "Μοιράσου στο Facebook"
+
+#: includes/functions-html.php:407
+msgid "Share on Friendfeed"
+msgstr "Μοιράσου στο Friendfeed"
+
+#: includes/functions-html.php:464
+msgid "Save"
+msgstr "Αποθήκευση"
+
+#: includes/functions-html.php:464
+msgid "Save new values"
+msgstr "Αποθήκευση νέων τιμών"
+
+#: includes/functions-html.php:464
+msgid "Cancel"
+msgstr "Ακύρωση"
+
+#: includes/functions-html.php:464
+msgid "Cancel editing"
+msgstr "Ακύρωση επεξεργασίας"
+
+#: includes/functions-html.php:466
+msgid "Error, URL not found"
+msgstr "Σφάλμα, το URL δεν βρέθηκε"
+
+#: includes/functions-html.php:512 includes/functions-html.php:513
+msgid "Edit"
+msgstr "Επεξεργασία"
+
+#: includes/functions-html.php:519 includes/functions-html.php:520
+msgid "Delete"
+msgstr "Διαγραφή"
+
+#: includes/functions-html.php:541
+msgid "Not a common link"
+msgstr "Δεν είναι συνηθισμένος σύδεσμος"
+
+#: includes/functions-html.php:627
+msgid "Original URL"
+msgstr "Αρχικό URL"
+
+#: includes/functions-html.php:631
+msgid "Actions"
+msgstr "Ενέργειες"
+
+#: includes/functions-html.php:697
+msgid "Username"
+msgstr "Όνομα χρήστη"
+
+#: includes/functions-html.php:701
+msgid "Password"
+msgstr "Κωδικός"
+
+#: includes/functions-html.php:705
+msgid "Login"
+msgstr "Σύνδεση"
+
+#: includes/functions-html.php:723 user/themes/full-bootstrap/theme.php:87
+#, php-format
+msgid "Hello <strong>%s</strong>"
+msgstr "Γειά σου <strong>%s</strong>"
+
+#: includes/functions-html.php:723 user/themes/full-bootstrap/theme.php:87
+msgid "Logout"
+msgstr "Αποσύνδεση"
+
+#: includes/functions-html.php:727
+msgid "Help"
+msgstr "Βοήθεια"
+
+#: includes/functions-html.php:734
+msgid "Go to the admin interface"
+msgstr "Πήγαινε στον πίνακα διαχείρισης"
+
+#: includes/functions-html.php:735
+msgid "Admin interface"
+msgstr "Πίνακας διαχείρισης"
+
+#: includes/functions-html.php:741
+msgid "Tools"
+msgstr "Εργαλεία"
+
+#: includes/functions-html.php:867 includes/functions-html.php:872
+msgid "Today"
+msgstr "Σήμερα"
+
+#: includes/functions-html.php:868 includes/functions-html.php:873
+msgid "Close"
+msgstr "Κλείσιμο"
+
+#: includes/functions-html.php:889
+#, php-format
+msgid "<a href=\"%s\">YOURLS version %s</a> is available. Please update!"
+msgstr ""
+"Είναι διαθέσιμη η <a href=\"%s\">%s έκδοση του YOURLS</a>. Παρακαλούμε "
+"αναβαθμίστε!"
+
+#: includes/functions-install.php:16 includes/functions.php:438
+msgid "Incorrect DB config, or could not connect to DB"
+msgstr ""
+"Λανθασμένη ρύθμιση βάσης δεδομένων, ή δεν μπορεί να γίνει σύνδεση με τη βάση "
+"δεδομένων"
+
+#: includes/functions-install.php:241
+#, php-format
+msgid "Table '%s' created."
+msgstr "Ο πίνακας '%s' δημιουργήθηκε."
+
+#: includes/functions-install.php:243
+#, php-format
+msgid "Error creating table '%s'."
+msgstr "Σφάλμα δημιουργίας πίνακα  '%s'."
+
+#: includes/functions-install.php:249
+msgid "Could not initialize options"
+msgstr "Οι επιλογές δεν μπόρεσαν να αρχικοποιηθούν"
+
+#: includes/functions-install.php:253
+msgid "Could not insert sample short URLs"
+msgstr "Δεν μπόρεσε να γίνει εισαγωγή δειγμάτων μικρών URLs"
+
+#: includes/functions-install.php:257
+msgid "YOURLS tables successfully created."
+msgstr "Οι πίνακες του YOURLS δημιουργήθηκαν επιτυχώς"
+
+#: includes/functions-install.php:259
+msgid "Error creating YOURLS tables."
+msgstr "Σφάλμα δημιουργίας πινάκων του YOURLS."
+
+#. //translators: weekday
+#: includes/functions-l10n.php:795 includes/functions-l10n.php:805
+#: includes/functions-l10n.php:818
+msgid "Sunday"
+msgstr "Κυριακή"
+
+#. //translators: weekday
+#: includes/functions-l10n.php:796 includes/functions-l10n.php:806
+#: includes/functions-l10n.php:819
+msgid "Monday"
+msgstr "Δευτέρα"
+
+#. //translators: weekday
+#: includes/functions-l10n.php:797 includes/functions-l10n.php:807
+#: includes/functions-l10n.php:820
+msgid "Tuesday"
+msgstr "Τρίτη"
+
+#. //translators: weekday
+#: includes/functions-l10n.php:798 includes/functions-l10n.php:808
+#: includes/functions-l10n.php:821
+msgid "Wednesday"
+msgstr "Τετάρτη"
+
+#. //translators: weekday
+#: includes/functions-l10n.php:799 includes/functions-l10n.php:809
+#: includes/functions-l10n.php:822
+msgid "Thursday"
+msgstr "Πέμπτη"
+
+#. //translators: weekday
+#: includes/functions-l10n.php:800 includes/functions-l10n.php:810
+#: includes/functions-l10n.php:823
+msgid "Friday"
+msgstr "Παρασκευή"
+
+#. //translators: weekday
+#: includes/functions-l10n.php:801 includes/functions-l10n.php:811
+#: includes/functions-l10n.php:824
+msgid "Saturday"
+msgstr "Σάββατο"
+
+#. //translators: one-letter abbreviation of the weekday
+#: includes/functions-l10n.php:805
+msgid "S_Sunday_initial"
+msgstr "Κ_Κυριακή_αρχικό"
+
+#. //translators: one-letter abbreviation of the weekday
+#: includes/functions-l10n.php:806
+msgid "M_Monday_initial"
+msgstr "Δ_Δευτέρα_αρχικό"
+
+#. //translators: one-letter abbreviation of the weekday
+#: includes/functions-l10n.php:807
+msgid "T_Tuesday_initial"
+msgstr "Τ_Τρίτη_αρχικό"
+
+#. //translators: one-letter abbreviation of the weekday
+#: includes/functions-l10n.php:808
+msgid "W_Wednesday_initial"
+msgstr "Τ_Τετάρτη_αρχικό"
+
+#. //translators: one-letter abbreviation of the weekday
+#: includes/functions-l10n.php:809
+msgid "T_Thursday_initial"
+msgstr "Π_Πέμπτη_αρχικό"
+
+#. //translators: one-letter abbreviation of the weekday
+#: includes/functions-l10n.php:810
+msgid "F_Friday_initial"
+msgstr "Πα_Παρασκευή_αρχικό"
+
+#. //translators: one-letter abbreviation of the weekday
+#: includes/functions-l10n.php:811
+msgid "S_Saturday_initial"
+msgstr "Σ_Σάββατο_αρχικό"
+
+#. //translators: three-letter abbreviation of the weekday
+#: includes/functions-l10n.php:818
+msgid "Sun"
+msgstr "ΚΥΡ"
+
+#. //translators: three-letter abbreviation of the weekday
+#: includes/functions-l10n.php:819
+msgid "Mon"
+msgstr "ΔΕΥ"
+
+#. //translators: three-letter abbreviation of the weekday
+#: includes/functions-l10n.php:820
+msgid "Tue"
+msgstr "ΤΡΙ"
+
+#. //translators: three-letter abbreviation of the weekday
+#: includes/functions-l10n.php:821
+msgid "Wed"
+msgstr "ΤΕΤ"
+
+#. //translators: three-letter abbreviation of the weekday
+#: includes/functions-l10n.php:822
+msgid "Thu"
+msgstr "ΠΕΜ"
+
+#. //translators: three-letter abbreviation of the weekday
+#: includes/functions-l10n.php:823
+msgid "Fri"
+msgstr "ΠΑΡ"
+
+#. //translators: three-letter abbreviation of the weekday
+#: includes/functions-l10n.php:824
+msgid "Sat"
+msgstr "ΣΑΒ"
+
+#. //translators: month name
+#: includes/functions-l10n.php:827 includes/functions-l10n.php:842
+msgid "January"
+msgstr "Ιανουάριος"
+
+#. //translators: month name
+#: includes/functions-l10n.php:828 includes/functions-l10n.php:843
+msgid "February"
+msgstr "Φεβρουάριος"
+
+#. //translators: month name
+#: includes/functions-l10n.php:829 includes/functions-l10n.php:844
+msgid "March"
+msgstr "Μάρτιος"
+
+#. //translators: month name
+#: includes/functions-l10n.php:830 includes/functions-l10n.php:845
+msgid "April"
+msgstr "Απρίλιος"
+
+#. //translators: month name
+#: includes/functions-l10n.php:831 includes/functions-l10n.php:846
+msgid "May"
+msgstr "Μάιος"
+
+#. //translators: month name
+#: includes/functions-l10n.php:832 includes/functions-l10n.php:847
+msgid "June"
+msgstr "Ιούνιος"
+
+#. //translators: month name
+#: includes/functions-l10n.php:833 includes/functions-l10n.php:848
+msgid "July"
+msgstr "Ιούλιος"
+
+#. //translators: month name
+#: includes/functions-l10n.php:834 includes/functions-l10n.php:849
+msgid "August"
+msgstr "Αύγουστος"
+
+#. //translators: month name
+#: includes/functions-l10n.php:835 includes/functions-l10n.php:850
+msgid "September"
+msgstr "Σεπτέμβριος"
+
+#. //translators: month name
+#: includes/functions-l10n.php:836 includes/functions-l10n.php:851
+msgid "October"
+msgstr "Οκτώβριος"
+
+#. //translators: month name
+#: includes/functions-l10n.php:837 includes/functions-l10n.php:852
+msgid "November"
+msgstr "Νοέμβριος"
+
+#. //translators: month name
+#: includes/functions-l10n.php:838 includes/functions-l10n.php:853
+msgid "December"
+msgstr "Δεκέμβριος"
+
+#. //translators: three-letter abbreviation of the month
+#: includes/functions-l10n.php:842
+msgid "Jan_January_abbreviation"
+msgstr "Ιαν_Ιανουάριος_συντόμευση"
+
+#. //translators: three-letter abbreviation of the month
+#: includes/functions-l10n.php:843
+msgid "Feb_February_abbreviation"
+msgstr "Φεβ_Φεβρουάριος_συντόμευση"
+
+#. //translators: three-letter abbreviation of the month
+#: includes/functions-l10n.php:844
+msgid "Mar_March_abbreviation"
+msgstr "Μαρ_Μάρτιος_συντόμευση"
+
+#. //translators: three-letter abbreviation of the month
+#: includes/functions-l10n.php:845
+msgid "Apr_April_abbreviation"
+msgstr "Απρο_Απρίλιος_συντόμευση"
+
+#. //translators: three-letter abbreviation of the month
+#: includes/functions-l10n.php:846
+msgid "May_May_abbreviation"
+msgstr "Μάι_Μάιος_συντόμευση"
+
+#. //translators: three-letter abbreviation of the month
+#: includes/functions-l10n.php:847
+msgid "Jun_June_abbreviation"
+msgstr "Ιούν_Ιούνιος_συντόμευση"
+
+#. //translators: three-letter abbreviation of the month
+#: includes/functions-l10n.php:848
+msgid "Jul_July_abbreviation"
+msgstr "Ιούλ_Ιούλιος_συντόμευση"
+
+#. //translators: three-letter abbreviation of the month
+#: includes/functions-l10n.php:849
+msgid "Aug_August_abbreviation"
+msgstr "Αύγ_Αύγουστος_συντόμευση"
+
+#. //translators: three-letter abbreviation of the month
+#: includes/functions-l10n.php:850
+msgid "Sep_September_abbreviation"
+msgstr "Σπε_Σεπτέμβριος_συντόμευση"
+
+#. //translators: three-letter abbreviation of the month
+#: includes/functions-l10n.php:851
+msgid "Oct_October_abbreviation"
+msgstr "Οκτ_Οκτώβριος_συντόμευση"
+
+#. //translators: three-letter abbreviation of the month
+#: includes/functions-l10n.php:852
+msgid "Nov_November_abbreviation"
+msgstr "Νοέ_Νοέμβριος_συντόμευση"
+
+#. //translators: three-letter abbreviation of the month
+#: includes/functions-l10n.php:853
+msgid "Dec_December_abbreviation"
+msgstr "Δεκ_Δεκέμβριος_συντόμευση"
+
+#: includes/functions-l10n.php:860
+msgid "am"
+msgstr "πμ"
+
+#: includes/functions-l10n.php:861
+msgid "pm"
+msgstr "μμ"
+
+#: includes/functions-l10n.php:862
+msgid "AM"
+msgstr "ΠΜ"
+
+#: includes/functions-l10n.php:863
+msgid "PM"
+msgstr "ΜΜ"
+
+#. //translators: $thousands_sep argument for http://php.net/number_format, default is ,
+#: includes/functions-l10n.php:869
+msgid "number_format_thousands_sep"
+msgstr "διαχ_χιλιάδων"
+
+#. //translators: $dec_point argument for http://php.net/number_format, default is .
+#: includes/functions-l10n.php:873
+msgid "number_format_decimal_point"
+msgstr "διαχ_δεκαδικών"
+
+#. //translators: 'rtl' or 'ltr'. This sets the text direction for YOURLS.
+#: includes/functions-l10n.php:880
+msgid "ltr"
+msgstr "αριστερά προς δεξιά"
+
+#: includes/functions-plugins.php:387
+msgid "Could not find and deactivated plugin :"
+msgid_plural "Could not find and deactivated plugins :"
+msgstr[0] "Δεν μπόρεσε να βρεθεί το πρόσθετο και απενεργοποιήθηκε"
+msgstr[1] "Δεν μπόρεσαν να βρεθούν κτα πρόσθετα αι απενεργοποιήθηκαν"
+
+#: includes/functions-plugins.php:425
+msgid "Not a valid plugin file"
+msgstr "Άκυρος τύπος αρχείου προσθέτου"
+
+#: includes/functions-plugins.php:430
+msgid "Plugin already activated"
+msgstr "Το πρόσθετο είναι ήδη ενεργοποιημένο"
+
+#: includes/functions-plugins.php:438
+#, php-format
+msgid "Plugin generated unexpected output. Error was: <br/><pre>%s</pre>"
+msgstr ""
+"Το πρόσθετο παρήγαγε μια μη αναμενόμενη έξοδο. Το σφάλμα ήταν:  <br/><pre>"
+"%s</pre>"
+
+#: includes/functions-plugins.php:461
+msgid "Plugin not active"
+msgstr "Το πρόσθετο δεν είναι ενεργό"
+
+#: includes/functions-plugins.php:541
+msgid ""
+"This page does not exist. Maybe a plugin you thought was activated is "
+"inactive?"
+msgstr ""
+"Αυτή η σελίδα δεν υπάρχει. Μήπως ένα πρόσθετο το οποίο θεωρούσατε ενεργό, "
+"δεν είναι;"
+
+#: includes/functions-plugins.php:541
+msgid "Invalid link"
+msgstr "Άκυρος σύνδεσμος"
+
+#: includes/functions.php:201
+msgid "Missing or malformed URL"
+msgstr "Δεν υπάρχει σύνδεσμος ή είναι κακοσχηματισμένος"
+
+#: includes/functions.php:215
+msgid "URL is a short URL"
+msgstr "Το URL είναι ήδη μικρό"
+
+#: includes/functions.php:247
+#, php-format
+msgid "Short URL %s already exists in database or is reserved"
+msgstr "Το μικρό URL %s υπάρχει ήδη στη βάση δεδομένων ή είναι μη διαθέσιμο"
+
+#. //translators: eg "http://someurl/ added to DB"
+#: includes/functions.php:253 includes/functions.php:275
+#, php-format
+msgid "%s added to database"
+msgstr "%s προστέθηκε στη βάση δεδομένων"
+
+#: includes/functions.php:283
+msgid "Error saving url to database"
+msgstr "Σφάλμα αποθήκευσης συνδέσμου στη βάση δεδομένων"
+
+#. //translators: eg "http://someurl/ already exists"
+#: includes/functions.php:300
+#, php-format
+msgid "%s already exists in database"
+msgstr "Το %s υπάρχει ήδη στη βάση δεδομένων"
+
+#: includes/functions.php:355
+msgid "Link updated in database"
+msgstr "Ο σύνδεσμος ανανεώθηκε στη βάση δεδομένων"
+
+#. //translators: "Error updating http://someurl/ (Shorturl: http://sho.rt/blah)"
+#: includes/functions.php:358
+#, php-format
+msgid "Error updating %s (Short URL: %s)"
+msgstr "Σφάλμα ανανέωσης  %s (Μικρό URL: %s)"
+
+#: includes/functions.php:364
+msgid "URL or keyword already exists in database"
+msgstr "Το URL ή η λέξη κλειδί υπάρχει ήδη στη βάση δεδομένων"
+
+#: includes/functions.php:761
+#, php-format
+msgid ""
+"if you are not redirected after 10 seconds, please <a href=\"%s\">click "
+"here</a>"
+msgstr ""
+"Αν δεν ανακατευθυνθείτε σε 10 δευτερόλεπτα, παρακαλούμε κάντε <a href=\"%s"
+"\">κλικ εδώ</a>"
+
+#: includes/functions.php:769
+#, php-format
+msgid "Please <a href=\"%s\">click here</a>"
+msgstr "Παρακαλούμε κάντε <a href=\"%s\">κλικ εδώ</a>"
+
+#: includes/functions.php:1394
+msgid "Too many URLs added too fast. Slow down please."
+msgstr "Πολλά URLs μπήκαν πολύ γρήγορα. Παρακαλούμε εισάγετε πιο αργά."
+
+#: includes/functions.php:1394
+msgid "Forbidden"
+msgstr "Απαγορευμένο"
+
+#: includes/functions.php:1673
+msgid "Unauthorized action or expired link"
+msgstr "Μη εξουσιοδοτημένη ενέργεια ή σύνδεσμος που έχει λήξει"
+
+#: includes/functions.php:1673
+msgid "Error"
+msgstr "Σφάλμα"
+
+#: includes/functions.php:2064
+msgid "Service temporarily unavailable"
+msgstr "Η υπηρεσία δεν είναι διαθέσιμη προσωρινά"
+
+#: includes/functions.php:2065
+msgid "Our service is currently undergoing scheduled maintenance."
+msgstr "Η υπηρεσία μας βρίσκεται σε κατάσταση προγραμματισμένης συντήρησης"
+
+#: includes/functions.php:2066
+msgid ""
+"Things should not last very long, thank you for your patience and please "
+"excuse the inconvenience"
+msgstr ""
+"Αυτό δεν πρέπει να αργεί τόσο, ευχαριστούμε για την υπομονή σας και "
+"παρακαλούμε να μας συγχωρήσετε για την ταλαιπωρία."
+
+#: includes/functions.php:2186
+#, php-format
+msgid ""
+"%1$s is <strong>deprecated</strong> since version %2$s! Use %3$s instead."
+msgstr ""
+"Το %1$s  <strong>δεν χρησιμοποιείται</strong> από την έκδοση %2$s! "
+"Χρησιμοποιήστε το %3$s αντί αυτού."
+
+#: includes/functions.php:2188
+#, php-format
+msgid ""
+"%1$s is <strong>deprecated</strong> since version %2$s with no alternative "
+"available."
+msgstr ""
+"Το %1$s <strong>δεν χρησιμοποιείται</strong> από την έκδοση %2$s! και δεν "
+"υπάρχει αντικαταστάτης του."
+
+#: user/plugins/sample-toolbar/plugin.php:62
+msgid "day"
+msgid_plural "days"
+msgstr[0] "ημέρα"
+msgstr[1] "ημέρες"
+
+#: user/plugins/sample-toolbar/plugin.php:67
+msgid "view"
+msgid_plural "views"
+msgstr[0] "προβολή"
+msgstr[1] "προβολές"
